@@ -1,0 +1,291 @@
+/* ==================== ALTERNATE THEME - ROYAL BLUE ==================== */
+
+/* ==================== WELCOME SCREEN ==================== */
+
+.welcome-root {
+    -fx-background-color: linear-gradient(to bottom, #1A237E, #0D47A1);
+}
+
+.welcome-box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 25, 0, 0, 8);
+}
+
+.welcome-title {
+    -fx-text-fill: #1A237E;
+}
+
+.welcome-subtitle {
+    -fx-text-fill: #555555;
+}
+
+.connection-form {
+    -fx-background-color: #E3F2FD;
+    -fx-background-radius: 10px;
+    -fx-padding: 20px;
+}
+
+.form-label {
+    -fx-text-fill: #1A237E;
+}
+
+.input-field {
+    -fx-background-radius: 5px;
+    -fx-border-color: #1976D2;
+    -fx-border-radius: 5px;
+    -fx-padding: 8px;
+}
+
+.connect-button {
+    -fx-background-color: #C0C0C0;
+    -fx-text-fill: #000000;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.connect-button:hover {
+    -fx-background-color: #A8A8A8;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.status-label {
+    -fx-text-fill: #555555;
+    -fx-font-style: italic;
+}
+
+/* ==================== GAMEPLAY SCREEN ==================== */
+
+.game-root {
+    -fx-background-color: #1A237E;
+}
+
+.game-header {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #1976D2;
+    -fx-border-width: 0 0 3 0;
+}
+
+.game-title {
+    -fx-text-fill: #1A237E;
+}
+
+.winnings-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-background-color: #1976D2;
+    -fx-padding: 8px 20px;
+    -fx-background-radius: 5px;
+}
+
+/* Betting Panel */
+.betting-panel {
+    -fx-background-color: #E3F2FD;
+    -fx-border-color: #1976D2;
+    -fx-border-width: 0 3 0 0;
+    -fx-pref-width: 250px;
+}
+
+.panel-title {
+    -fx-text-fill: #1A237E;
+    -fx-underline: true;
+}
+
+.bet-section {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 5px;
+    -fx-padding: 10px;
+    -fx-border-color: #BBDEFB;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+}
+
+.bet-label {
+    -fx-text-fill: #1A237E;
+}
+
+.bet-field {
+    -fx-background-radius: 5px;
+    -fx-border-color: #1976D2;
+    -fx-border-radius: 5px;
+}
+
+.deal-button {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+
+.deal-button:hover {
+    -fx-background-color: #388E3C;
+}
+
+.deal-button:disabled {
+    -fx-background-color: #BBDEFB;
+    -fx-text-fill: #1976D2;
+}
+
+.bets-display {
+    -fx-background-color: #BBDEFB;
+    -fx-background-radius: 5px;
+}
+
+.bets-title {
+    -fx-text-fill: #1A237E;
+}
+
+.bet-display-label {
+    -fx-text-fill: #1A237E;
+}
+
+.play-button {
+    -fx-background-color: #2196F3;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+
+.play-button:hover {
+    -fx-background-color: #1976D2;
+}
+
+.play-button:disabled {
+    -fx-background-color: #BBDEFB;
+    -fx-text-fill: #1976D2;
+}
+
+.fold-button {
+    -fx-background-color: #F44336;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+
+.fold-button:hover {
+    -fx-background-color: #D32F2F;
+}
+
+.fold-button:disabled {
+    -fx-background-color: #BBDEFB;
+    -fx-text-fill: #1976D2;
+}
+
+/* Card Area */
+.card-area {
+    -fx-background-color: #1A237E;
+}
+
+.hand-label {
+    -fx-text-fill: #E3F2FD;
+}
+
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #1976D2;
+    -fx-border-width: 4px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 20px 30px;
+    -fx-min-width: 100px;
+    -fx-min-height: 140px;
+    -fx-alignment: center;
+}
+
+.card-face {
+    -fx-text-fill: #000000;
+}
+
+.card-back {
+    -fx-background-color: #1565C0;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Info Panel */
+.info-panel {
+    -fx-background-color: #E3F2FD;
+    -fx-border-color: #1976D2;
+    -fx-border-width: 0 0 0 3;
+    -fx-pref-width: 270px;
+}
+
+.info-area {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #1976D2;
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-control-inner-background: #FFFFFF;
+}
+
+/* ==================== RESULT SCREEN ==================== */
+
+.result-root {
+    -fx-background-color: linear-gradient(to bottom, #1A237E, #0D47A1);
+}
+
+.result-box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 25, 0, 0, 8);
+}
+
+.result-label {
+    -fx-text-fill: #1A237E;
+}
+
+.amount-label {
+    -fx-text-fill: #1A237E;
+}
+
+.details-section {
+    -fx-background-color: #E3F2FD;
+    -fx-background-radius: 10px;
+    -fx-padding: 15px;
+}
+
+.details-title {
+    -fx-text-fill: #1A237E;
+}
+
+.details-area {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #1976D2;
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-control-inner-background: #FFFFFF;
+}
+
+.total-winnings-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-background-color: #1976D2;
+    -fx-padding: 10px 30px;
+    -fx-background-radius: 5px;
+}
+
+.play-again-button {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.play-again-button:hover {
+    -fx-background-color: #388E3C;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.exit-button {
+    -fx-background-color: #757575;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.exit-button:hover {
+    -fx-background-color: #616161;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}

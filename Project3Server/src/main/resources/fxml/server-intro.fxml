@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="ServerController" styleClass="root-pane">
+    
+    <center>
+        <VBox alignment="CENTER" spacing="20" styleClass="intro-box">
+            <padding>
+                <Insets top="50" right="50" bottom="50" left="50"/>
+            </padding>
+            
+            <!-- Title -->
+            <Label text="3 Card Poker Server" styleClass="title-label">
+                <font>
+                    <Font name="System Bold" size="32"/>
+                </font>
+            </Label>
+            
+            <!-- Subtitle -->
+            <Label text="Configure and Start Server" styleClass="subtitle-label">
+                <font>
+                    <Font size="16"/>
+                </font>
+            </Label>
+            
+            <!-- Port Input Section -->
+            <VBox alignment="CENTER" spacing="10" styleClass="input-section">
+                <Label text="Server Port Number:" styleClass="label-text">
+                    <font>
+                        <Font size="14"/>
+                    </font>
+                </Label>
+                
+                <TextField fx:id="portField" promptText="Enter port (e.g., 5555)" 
+                          prefWidth="250" styleClass="port-field">
+                    <font>
+                        <Font size="14"/>
+                    </font>
+                </TextField>
+            </VBox>
+            
+            <!-- Start Button -->
+            <Button fx:id="startButton" text="Start Server" onAction="#handleStartServer" 
+                   prefWidth="200" prefHeight="40" styleClass="start-button">
+                <font>
+                    <Font size="16"/>
+                </font>
+            </Button>
+            
+            <!-- Status Label -->
+            <Label fx:id="statusLabel" text="" styleClass="status-label">
+                <font>
+                    <Font size="12"/>
+                </font>
+            </Label>
+            
+            <!-- Info Text -->
+            <Label text="Server will accept up to 8 client connections" 
+                  styleClass="info-label">
+                <font>
+                    <Font size="11"/>
+                </font>
+            </Label>
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,136 @@
+/* Main Root Pane */
+.root-pane {
+    -fx-background-color: #0B5F2F;
+}
+
+/* Intro Box */
+.intro-box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 15, 0, 0, 3);
+}
+
+/* Title Label */
+.title-label {
+    -fx-text-fill: #0B5F2F;
+    -fx-font-weight: bold;
+}
+
+/* Subtitle Label */
+.subtitle-label {
+    -fx-text-fill: #666666;
+}
+
+/* Input Section */
+.input-section {
+    -fx-padding: 20px;
+}
+
+/* Port Field */
+.port-field {
+    -fx-font-size: 14px;
+    -fx-background-radius: 5px;
+    -fx-border-color: #CCCCCC;
+    -fx-border-radius: 5px;
+}
+
+/* Start Button */
+.start-button {
+    -fx-background-color: #FFD700;
+    -fx-text-fill: #000000;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+.start-button:hover {
+    -fx-background-color: #FFC700;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* Status Label */
+.status-label {
+    -fx-text-fill: #333333;
+}
+
+/* Info Label */
+.info-label {
+    -fx-text-fill: #888888;
+    -fx-font-style: italic;
+}
+
+/* Top Bar */
+.top-bar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #CCCCCC;
+    -fx-border-width: 0 0 2 0;
+}
+
+/* Header Label */
+.header-label {
+    -fx-text-fill: #0B5F2F;
+}
+
+/* Client Count Label */
+.client-count-label {
+    -fx-text-fill: #333333;
+    -fx-background-color: #F0F0F0;
+    -fx-padding: 8px 15px;
+    -fx-background-radius: 5px;
+}
+
+/* Stop Button */
+.stop-button {
+    -fx-background-color: #DC3545;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+    -fx-padding: 8px 20px;
+}
+
+.stop-button:hover {
+    -fx-background-color: #C82333;
+}
+
+/* Content Box */
+.content-box {
+    -fx-background-color: #FFFFFF;
+}
+
+/* Section Label */
+.section-label {
+    -fx-text-fill: #333333;
+}
+
+/* Game Log ListView */
+.game-log-list {
+    -fx-background-color: #F8F9FA;
+    -fx-border-color: #CCCCCC;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+}
+
+.game-log-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #333333;
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 12px;
+}
+
+.game-log-list .list-cell:filled:hover {
+    -fx-background-color: #E9ECEF;
+}
+
+/* Bottom Bar */
+.bottom-bar {
+    -fx-background-color: #F8F9FA;
+    -fx-border-color: #CCCCCC;
+    -fx-border-width: 2 0 0 0;
+}
+
+/* Footer Label */
+.footer-label {
+    -fx-text-fill: #666666;
+    -fx-font-style: italic;
+}
